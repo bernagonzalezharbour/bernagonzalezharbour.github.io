@@ -119,7 +119,7 @@ content:
       - { name: nombre, label: Nombre, type: string, required: true }
       - { name: presentacion, label: Frase de presentación, type: string }
       - { name: textoDestacado, label: Texto sobre el libro destacado, type: string }
-      - { name: libroDestacado, label: Libro destacado, description: Déjalo vacío para mostrar siempre el libro más reciente. Para elegir otro, escribe su título exacto., type: string }
+      - { name: libroDestacado, label: Libro destacado, description: "Déjalo vacío para mostrar siempre el libro más reciente. Para elegir otro, escribe su título exacto.", type: string }
 
   - name: el-pais
     label: Artículos en El País
