@@ -1,0 +1,40 @@
+{
+  "lista": [
+    {
+      "anio": "2026",
+      "titulo": "Finalista del Premio Espartaco",
+      "detalle": "Semana Negra de Gijón, por Qué fue de los Lighthouse",
+      "enlace": "https://www.semananegra.org/galardon/que-fue-de-los-lighthouse/"
+    },
+    {
+      "anio": "2022",
+      "titulo": "Premio Granada Noir",
+      "detalle": "Por su trayectoria literaria",
+      "enlace": "https://elpais.com/cultura/2022-11-18/el-festival-granada-noir-premia-a-berna-gonzalez-harbour-y-a-empar-fernandez.html"
+    },
+    {
+      "anio": "2020",
+      "titulo": "Premio Dashiell Hammett",
+      "detalle": "Semana Negra de Gijón, por El sueño de la razón",
+      "enlace": "https://elpais.com/cultura/2020/07/10/elemental/1594372587_815803.html"
+    },
+    {
+      "anio": "2019",
+      "titulo": "Premio José Estrañi",
+      "detalle": "Asociación de Periodistas de Cantabria",
+      "enlace": "https://fape.es/la-asociacion-de-periodistas-de-cantabria-otorga-el-premio-estrani-2019-a-berna-gonzalez-harbour/"
+    },
+    {
+      "anio": "2018",
+      "titulo": "Premio de los libreros de Cantabria",
+      "detalle": "Asociación de Libreros de Cantabria",
+      "enlace": ""
+    },
+    {
+      "anio": "2018",
+      "titulo": "Finalista del Premio Dashiell Hammett",
+      "detalle": "Por Las lágrimas de Claire Jones",
+      "enlace": ""
+    }
+  ]
+}

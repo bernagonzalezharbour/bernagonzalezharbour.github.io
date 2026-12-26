@@ -1,0 +1,145 @@
+# Formularios del panel (Pages CMS). No hace falta tocar este archivo.
+media:
+  input: imagenes
+  output: imagenes
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+  maxsize: 5MB
+
+content:
+  - name: libros-ruiz
+    label: "Libros: comisaria Ruiz"
+    type: file
+    path: datos/libros-ruiz.json
+    fields:
+      - { name: introduccion, label: Texto de introducción, type: text }
+      - name: lista
+        label: Libros
+        description: Se ordenan solos en la web, del más antiguo al más reciente.
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{titulo} ({anio})" } }
+        fields: &libro
+          - { name: titulo, label: Título, type: string, required: true }
+          - name: anio
+            label: Año
+            type: string
+            required: true
+            pattern: { regex: "^[0-9]{4}$", message: "Escribe el año con cuatro cifras, por ejemplo 2027" }
+          - { name: editorial, label: Editorial, type: string }
+          - { name: nota, label: Nota destacada, description: "Opcional. Por ejemplo: Premio Dashiell Hammett 2020", type: string }
+          - { name: resumen, label: Resumen, description: Una o dos frases., type: text }
+          - { name: portada, label: Cubierta, description: Sube aquí la imagen de la cubierta., type: image }
+          - { name: portadaEnlace, label: Dirección web de la cubierta, description: Solo se usa si no has subido una imagen arriba., type: string }
+          - name: enlace
+            label: Enlace a la ficha del libro
+            type: string
+            pattern: &web { regex: "^https?://\\S+$", message: "El enlace tiene que empezar por https://" }
+
+  - name: otros-libros
+    label: "Libros: otros"
+    type: file
+    path: datos/otros-libros.json
+    fields:
+      - name: lista
+        label: Libros
+        description: Se ordenan solos en la web, del más reciente al más antiguo.
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{titulo} ({anio})" } }
+        fields: *libro
+
+  - name: criticas
+    label: "Prensa: críticas"
+    type: file
+    path: datos/criticas.json
+    fields:
+      - name: lista
+        label: Críticas
+        description: Se ordenan solas por fecha, la más reciente primero. Las que no tienen fecha van al final.
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{titulo} · {medio}" } }
+        fields:
+          - { name: titulo, label: Libro o titular, type: string, required: true }
+          - &medio { name: medio, label: Medio y firma, description: "Por ejemplo: El Cultural, por Elena Costa", type: string, required: true }
+          - &fecha { name: fecha, label: Fecha, type: date, default: "" }
+          - &resumen { name: resumen, label: Resumen, description: Opcional. Una frase., type: text }
+          - &enlace { name: enlace, label: Enlace, type: string, pattern: *web }
+
+  - name: entrevistas
+    label: "Prensa: entrevistas"
+    type: file
+    path: datos/entrevistas.json
+    fields:
+      - name: lista
+        label: Entrevistas
+        description: Se ordenan solas por fecha, la más reciente primero. Las que no tienen fecha van al final.
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{titulo} · {medio}" } }
+        fields:
+          - { name: titulo, label: Titular, type: string, required: true }
+          - *medio
+          - *fecha
+          - *resumen
+          - *enlace
+
+  - name: distinciones
+    label: "Prensa: distinciones"
+    type: file
+    path: datos/distinciones.json
+    fields:
+      - name: lista
+        label: Distinciones
+        description: Se ordenan solas por año, la más reciente primero.
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{anio} · {titulo}" } }
+        fields:
+          - name: anio
+            label: Año
+            type: string
+            required: true
+            pattern: { regex: "^[0-9]{4}$", message: "Escribe el año con cuatro cifras, por ejemplo 2027" }
+          - { name: titulo, label: Premio, type: string, required: true }
+          - { name: detalle, label: Detalle, description: Quién lo concede o por qué obra., type: string }
+          - *enlace
+
+  - name: biografia
+    label: Biografía
+    type: file
+    path: datos/biografia.json
+    fields:
+      - { name: texto, label: Texto, description: Deja una línea en blanco para separar párrafos., type: text, required: true }
+      - { name: foto, label: Foto, description: Sube aquí la foto., type: image }
+      - { name: fotoEnlace, label: Dirección web de la foto, description: Solo se usa si no has subido una foto arriba., type: string }
+      - { name: creditoFoto, label: Crédito de la foto, type: string }
+
+  - name: portada
+    label: Portada
+    type: file
+    path: datos/portada.json
+    fields:
+      - { name: nombre, label: Nombre, type: string, required: true }
+      - { name: presentacion, label: Frase de presentación, type: string }
+      - { name: textoDestacado, label: Texto sobre el libro destacado, type: string }
+      - { name: libroDestacado, label: Libro destacado, description: Déjalo vacío para mostrar siempre el libro más reciente. Para elegir otro, escribe su título exacto., type: string }
+
+  - name: el-pais
+    label: Artículos en El País
+    type: file
+    path: datos/el-pais.json
+    fields:
+      - { name: texto, label: Texto, type: text }
+      - { name: boton, label: Texto del botón, type: string }
+      - *enlace
+
+  - name: redes
+    label: Redes sociales
+    type: file
+    path: datos/redes.json
+    fields:
+      - name: lista
+        label: Redes
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{nombre}" } }
+        fields:
+          - { name: nombre, label: Red social, type: string, required: true }
+          - { name: usuario, label: Usuario, type: string }
+          - *enlace

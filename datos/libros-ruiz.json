@@ -1,0 +1,45 @@
+{
+  "introduccion": "Cuatro novelas negras protagonizadas por la comisaria María Ruiz, en orden de lectura.",
+  "lista": [
+    {
+      "titulo": "Verano en rojo",
+      "anio": "2012",
+      "editorial": "RBA. Reeditada en Booket en 2023",
+      "nota": "Llevada al cine en 2023",
+      "resumen": "Madrid, verano de 2010. Mientras el país vive pendiente del Mundial, la comisaria Ruiz investiga el asesinato de un joven sin apenas pistas.",
+      "portada": "",
+      "portadaEnlace": "https://proassetspdlcom.cdnstatics2.com/usuaris/libros/thumbs/742d3e13-708a-4f20-935d-72d670c68af6/d_1200_1200/portada_verano-en-rojo_berna-gonzalez-harbour_202307191726.webp",
+      "enlace": "https://www.planetadelibros.com/libro-verano-en-rojo/374677"
+    },
+    {
+      "titulo": "Margen de error",
+      "anio": "2014",
+      "editorial": "RBA",
+      "nota": "",
+      "resumen": "Ruiz vuelve al trabajo tras una larga convalecencia el mismo día en que aparece un hombre muerto en el Retiro. El caso apunta a una serie de suicidios en una multinacional.",
+      "portada": "",
+      "portadaEnlace": "https://static.cegal.es/imagenes/marcadas/9788490/978849056106.gif",
+      "enlace": "https://www.todostuslibros.com/libros/margen-de-error_978-84-9056-106-5"
+    },
+    {
+      "titulo": "Las lágrimas de Claire Jones",
+      "anio": "2017",
+      "editorial": "Destino",
+      "nota": "Finalista del Premio Dashiell Hammett",
+      "resumen": "Desterrada en Soria, la comisaria reabre un caso de 1954 que nunca se resolvió.",
+      "portada": "",
+      "portadaEnlace": "https://proassetspdlcom.cdnstatics2.com/usuaris/libros/thumbs/4054f7d3-10ae-4597-9853-49513a1423a2/d_1200_1200/portada_las-lagrimas-de-claire-jones_berna-gonzalez-harbour_201703211809.webp",
+      "enlace": "https://www.planetadelibros.com/libro-las-lagrimas-de-claire-jones/250380"
+    },
+    {
+      "titulo": "El sueño de la razón",
+      "anio": "2019",
+      "editorial": "Destino",
+      "nota": "Premio Dashiell Hammett 2020",
+      "resumen": "Suspendida y fuera del cuerpo, Ruiz regresa a Madrid para preparar su defensa y se cruza con un crimen inspirado en la obra de Goya.",
+      "portada": "",
+      "portadaEnlace": "https://proassetspdlcom.cdnstatics2.com/usuaris/libros/thumbs/5afaa1a3-ad63-419b-8fdf-8c68d357fb74/d_1200_1200/portada_el-sueno-de-la-razon_berna-gonzalez-harbour_201812191550.webp",
+      "enlace": "https://www.planetadelibros.com/libro-el-sueno-de-la-razon/291149"
+    }
+  ]
+}

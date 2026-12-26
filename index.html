@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berna González Harbour</title>
+<meta name="description" content="Libros, biografía, artículos y prensa de la escritora y periodista Berna González Harbour, autora de la serie de la comisaria Ruiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--rojo:#c4122f;--hondo:#8f0b20;--rosa:#ffe1de;--tinta:#1b1416;--gris:#66575a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#fff;color:var(--tinta);font:17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-stretch:75%;font-weight:800;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(52px,8vw,104px);line-height:.94}
+h2{font-size:clamp(36px,5vw,52px)}
+h3{font-size:26px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.rojo{background:var(--rojo);color:#fff}
+.rosa{background:var(--rosa)}
+.boton{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;background:#fff;color:var(--hondo);font-weight:700;text-decoration:none}
+.boton:hover{background:var(--tinta);color:#fff}
+
+nav{position:sticky;top:0;z-index:5;background:var(--rojo);color:#fff;padding:0 max(5vw,16px)}
+nav ul{max-width:1240px;margin:auto;display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+nav li{flex:none}
+nav a{display:flex;align-items:center;min-height:52px;white-space:nowrap;text-decoration:none;font-weight:600;font-size:16px}
+nav a:hover{text-decoration:underline}
+
+.hero{padding-top:clamp(28px,4vw,56px);background:linear-gradient(var(--rojo) 0 88%,var(--hondo) 88%)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center}
+.hero .lema{font-size:20px;margin:24px 0 36px;max-width:28em}
+.hero .dest{font-weight:600}
+.hero h2{font-size:32px;margin:4px 0 20px}
+.hero .cubierta{max-width:380px;margin:auto;box-shadow:-22px 22px 0 #0003}
+
+.bio .in{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.bio p+p{margin-top:1em}
+.bio .txt{max-width:68ch}
+.bio h2{margin-bottom:24px}
+.bio small{display:block;margin-top:8px;font-size:14px;color:var(--gris)}
+
+.cab{display:grid;gap:12px;margin-bottom:40px;max-width:60ch}
+.libros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px clamp(18px,2.6vw,36px)}
+.libros a{display:block;text-decoration:none}
+.libros a:hover h3{text-decoration:underline}
+.libros h3{margin:20px 0 6px}
+.libros .ed{font-size:15px;color:var(--gris)}
+.rosa .ed{color:#6d4046}
+.libros .nota{font-weight:700;font-size:15px;color:var(--hondo)}
+.libros .res{margin-top:10px;font-size:16px;line-height:1.5}
+.cubierta{aspect-ratio:2/3;background:var(--hondo);color:#fff;overflow:hidden;display:grid}
+.cubierta>*{grid-area:1/1}
+.cubierta img{width:100%;height:100%;object-fit:cover}
+.cubierta b{padding:16px;font-size:26px;font-stretch:75%;line-height:1.05;align-self:end}
+
+.pais .in{display:flex;flex-wrap:wrap;gap:28px 64px;align-items:center;justify-content:space-between}
+.pais div div{max-width:52ch}
+.pais h2{margin-bottom:14px}
+
+.prensa>.in>h2{margin-bottom:44px}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(32px,6vw,88px)}
+.prensa h3{font-size:32px;margin-bottom:16px}
+.dos li{border-top:1px solid #d9c9cb}
+.dos li a{display:block;padding:18px 0;text-decoration:none}
+.dos li a:hover strong{text-decoration:underline}
+.dos strong{display:block;font-size:19px;line-height:1.3}
+.dos span{display:block;font-size:15px;color:var(--gris);margin-top:4px}
+.dos em{display:block;font-style:normal;font-size:16px;margin-top:6px}
+.premios{margin-top:72px}
+.premios li{display:grid;grid-template-columns:130px minmax(0,1fr);align-items:baseline;gap:4px 24px;padding:14px 0;border-top:1px solid #d9c9cb}
+.premios .anio{font-stretch:75%;font-weight:800;font-size:40px;line-height:1;color:var(--rojo)}
+.premios strong{font-size:20px}
+.premios p{color:var(--gris);font-size:16px}
+
+.redes h2{margin-bottom:32px}
+.redes ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.redes li a{display:block;padding:22px 0;border-top:3px solid #fff;text-decoration:none;overflow-wrap:anywhere}
+.redes li a:hover b{text-decoration:underline}
+.redes b{display:block;font-size:30px;font-stretch:75%;font-weight:800}
+#aviso{padding:32px max(5vw,16px);font-size:18px}
+
+@media(max-width:900px){.libros{grid-template-columns:repeat(2,minmax(0,1fr))}.bio .in{grid-template-columns:200px minmax(0,1fr)}}
+@media(max-width:640px){
+.hero .in,.bio .in,.dos,.redes ul{grid-template-columns:minmax(0,1fr)}
+.hero .cubierta{width:62%}
+.bio .foto{max-width:220px}
+.redes ul{gap:0}
+.libros h3{font-size:22px}
+.premios li{grid-template-columns:76px minmax(0,1fr);gap:4px 12px}.premios .anio{font-size:30px}
+nav ul{gap:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Principal"><ul>
+<li><a href="#biografia">Biografía</a></li>
+<li><a href="#libros">Libros</a></li>
+<li><a href="#elpais">Artículos en El País</a></li>
+<li><a href="#prensa">Prensa</a></li>
+<li><a href="#redes">Redes sociales</a></li>
+</ul></nav>
+<p id="aviso" hidden>No se han podido cargar los contenidos. Recarga la página dentro de un momento.</p>
+<main id="web"></main>
+
+<script>
+{
+const web = document.getElementById('web');
+const leer = n => fetch(`datos/${n}.json`, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(n); return r.json(); });
+const nombres = ['portada', 'biografia', 'libros-ruiz', 'otros-libros', 'el-pais', 'criticas', 'entrevistas', 'distinciones', 'redes'];
+
+Promise.all(nombres.map(leer)).then(([portada, bio, ruiz, otros, pais, criticas, entrevistas, distinciones, redes]) => {
+  // Orden automático: b - a, más reciente primero; sin fecha, al final.
+  const orden = (o, campo) => [...(o.lista || [])].sort((x, y) => String(y[campo] || '').localeCompare(String(x[campo] || '')));
+  const C = { ...portada,
+    librosRuiz: orden(ruiz, 'anio').reverse(), otrosLibros: orden(otros, 'anio'),
+    criticas: orden(criticas, 'fecha'), entrevistas: orden(entrevistas, 'fecha'), distinciones: orden(distinciones, 'anio') };
+  const dia = f => /^\d{4}-\d\d-\d\d/.test(f || '') ? new Date(f.slice(0, 10) + 'T00:00:00Z').toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
+  const e = t => String(t ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+  const url = u => { u = String(u || '').replace(/^\/imagenes\//, 'imagenes/'); return /^(https?:\/\/|imagenes\/)/.test(u) ? e(u) : ''; };
+  const a = (u, dentro, clase = '') => url(u)
+    ? `<a class="${clase}" href="${url(u)}" target="_blank" rel="noopener">${dentro}</a>`
+    : `<div class="${clase}">${dentro}</div>`;
+  // Si la imagen falla, queda visible el título sobre fondo rojo.
+  const cubierta = l => `<div class="cubierta"><b>${e(l.titulo)}</b>${url(l.portada || l.portadaEnlace) ? `<img src="${url(l.portada || l.portadaEnlace)}" alt="Cubierta de ${e(l.titulo)}" referrerpolicy="no-referrer">` : ''}</div>`;
+  const libros = lista => `<ul class="libros">${lista.map(l => `<li>${a(l.enlace, `${cubierta(l)}
+    <h3>${e(l.titulo)}</h3>
+    <p class="ed">${e(l.anio)}. ${e(l.editorial)}</p>
+    ${l.nota ? `<p class="nota">${e(l.nota)}</p>` : ''}
+    <p class="res">${e(l.resumen)}</p>`)}</li>`).join('')}</ul>`;
+  const prensa = lista => `<ul>${lista.map(p => `<li>${a(p.enlace, `<strong>${e(p.titulo)}</strong>
+    <span>${e([p.medio, dia(p.fecha)].filter(Boolean).join('. '))}</span>
+    ${p.resumen ? `<em>${e(p.resumen)}</em>` : ''}`)}</li>`).join('')}</ul>`;
+  const todos = orden({ lista: [...C.otrosLibros, ...C.librosRuiz] }, 'anio');
+  const d = todos.find(l => l.titulo === (C.libroDestacado || '').trim()) || todos[0];
+
+  web.innerHTML = `
+  <header class="band rojo hero"><div class="in">
+    <div>
+      <h1>${e(C.nombre)}</h1>
+      <p class="lema">${e(C.presentacion)}</p>
+      <p class="dest">${e(C.textoDestacado)}</p>
+      <h2>${e(d.titulo)}</h2>
+      <a class="boton" href="#libros">Ver todos los libros</a>
+    </div>
+    ${cubierta(d)}
+  </div></header>
+
+  <section class="band bio" id="biografia"><div class="in">
+    <div class="foto">${url(bio.foto || bio.fotoEnlace) ? `<img src="${url(bio.foto || bio.fotoEnlace)}" alt="Retrato de ${e(C.nombre)}" referrerpolicy="no-referrer"><small>${e(bio.creditoFoto)}</small>` : ''}</div>
+    <div class="txt"><h2>Biografía</h2>${String(bio.texto || '').split(/\n\s*\n/).map(p => `<p>${e(p)}</p>`).join('')}</div>
+  </div></section>
+
+  <div id="libros">
+    <section class="band rosa"><div class="in">
+      <div class="cab"><h2>La serie de la comisaria Ruiz</h2><p>${e(ruiz.introduccion)}</p></div>
+      ${libros(C.librosRuiz)}
+    </div></section>
+    <section class="band"><div class="in">
+      <div class="cab"><h2>Otros libros</h2></div>
+      ${libros(C.otrosLibros)}
+    </div></section>
+  </div>
+
+  <section class="band rojo pais" id="elpais"><div class="in">
+    <div><div><h2>Artículos en El País</h2><p>${e(pais.texto)}</p></div></div>
+    ${a(pais.enlace, e(pais.boton), 'boton')}
+  </div></section>
+
+  <section class="band prensa" id="prensa"><div class="in">
+    <h2>Prensa</h2>
+    <div class="dos">
+      <div><h3>Críticas</h3>${prensa(C.criticas)}</div>
+      <div><h3>Entrevistas</h3>${prensa(C.entrevistas)}</div>
+    </div>
+    <div class="premios"><h3>Distinciones</h3><ul>${C.distinciones.map(p => `<li>
+      <span class="anio">${e(p.anio)}</span>
+      <div><strong>${url(p.enlace) ? a(p.enlace, e(p.titulo)) : e(p.titulo)}</strong><p>${e(p.detalle)}</p></div></li>`).join('')}</ul></div>
+  </div></section>
+
+  <footer class="band rojo redes" id="redes"><div class="in">
+    <h2>Redes sociales</h2>
+    <ul>${(redes.lista || []).map(r => `<li>${a(r.enlace, `<b>${e(r.nombre)}</b>${e(r.usuario)}`)}</li>`).join('')}</ul>
+  </div></footer>`;
+
+  web.querySelectorAll('.cubierta img').forEach(i => i.addEventListener('error', () => i.remove()));
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}).catch(() => { document.getElementById('aviso').hidden = false; });
+}
+</script>
+</body>
+</html>

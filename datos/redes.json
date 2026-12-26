@@ -1,0 +1,19 @@
+{
+  "lista": [
+    {
+      "nombre": "Instagram",
+      "usuario": "@bernagonzalezharbour",
+      "enlace": "https://www.instagram.com/bernagonzalezharbour/"
+    },
+    {
+      "nombre": "X",
+      "usuario": "@BernaGHarbour",
+      "enlace": "https://x.com/BernaGHarbour"
+    },
+    {
+      "nombre": "TikTok",
+      "usuario": "@bernagonzalezharbour",
+      "enlace": "https://www.tiktok.com/@bernagonzalezharbour"
+    }
+  ]
+}
