@@ -75,6 +75,7 @@ nav a:hover{text-decoration:underline}
 .dos strong{display:block;font-size:19px;line-height:1.3}
 .dos span{display:block;font-size:15px;color:var(--gris);margin-top:4px}
 .dos em{display:block;font-style:normal;font-size:16px;margin-top:6px}
+.dos .cita{font-size:18px;line-height:1.45;color:var(--hondo);font-weight:600}
 .premios{margin-top:72px}
 .premios li{display:grid;grid-template-columns:130px minmax(0,1fr);align-items:baseline;gap:4px 24px;padding:14px 0;border-top:1px solid #d9c9cb}
 .premios .anio{font-stretch:75%;font-weight:800;font-size:40px;line-height:1;color:var(--rojo)}
@@ -139,7 +140,7 @@ Promise.all(nombres.map(leer)).then(([portada, bio, ruiz, otros, pais, criticas,
     <p class="res">${e(l.resumen)}</p>`)}</li>`).join('')}</ul>`;
   const prensa = lista => `<ul>${lista.map(p => `<li>${a(p.enlace, `<strong>${e(p.titulo)}</strong>
     <span>${e([p.medio, dia(p.fecha)].filter(Boolean).join('. '))}</span>
-    ${p.resumen ? `<em>${e(p.resumen)}</em>` : ''}`)}</li>`).join('')}</ul>`;
+    ${p.cita ? `<em class="cita">«${e(String(p.cita).trim().replace(/^[«“"]+|[»”"]+$/g, ''))}»</em>` : p.resumen ? `<em>${e(p.resumen)}</em>` : ''}`)}</li>`).join('')}</ul>`;
   const todos = orden({ lista: [...C.otrosLibros, ...C.librosRuiz] }, 'anio');
   const d = todos.find(l => l.titulo === (C.libroDestacado || '').trim()) || todos[0];
 

@@ -61,7 +61,8 @@ content:
           - { name: titulo, label: Libro o titular, type: string, required: true }
           - &medio { name: medio, label: Medio y firma, description: "Por ejemplo: El Cultural, por Elena Costa", type: string, required: true }
           - &fecha { name: fecha, label: Fecha, type: date, default: "" }
-          - &resumen { name: resumen, label: Resumen, description: Opcional. Una frase., type: text }
+          - { name: cita, label: Cita de la crítica, description: "Copia una frase literal y corta de la crítica. Las comillas se ponen solas.", type: text }
+          - &resumen { name: resumen, label: Resumen, description: "Opcional. Una frase. En las críticas solo se ve si no hay cita.", type: text }
           - &enlace { name: enlace, label: Enlace, type: string, pattern: *web }
 
   - name: entrevistas
